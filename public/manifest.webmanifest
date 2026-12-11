@@ -1,0 +1,30 @@
+{
+  "id": "/",
+  "name": "BETWEEN",
+  "short_name": "BETWEEN",
+  "description": "An interactive research application exploring how college students interpret ambiguous digital messages.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F8F5FF",
+  "theme_color": "#8058C2",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "dir": "auto",
+  "lang": "en",
+  "display_override": [
+    "fullscreen",
+    "window-controls-overlay"
+  ],
+  "categories": [
+    "development",
+    "education"
+  ]
+}
